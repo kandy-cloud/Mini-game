@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Main.gd" id="1_7m2wq"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_7m2wq")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="LevelLabel" type="Label" parent="HUD"]
+offset_left = 24.0
+offset_top = 18.0
+offset_right = 220.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.92, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "LEVEL 1"
+
+[node name="TimerLabel" type="Label" parent="HUD"]
+offset_left = 250.0
+offset_top = 18.0
+offset_right = 470.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.92, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+text = "0.0s"
+
+[node name="MessageLabel" type="Label" parent="HUD"]
+offset_left = 140.0
+offset_top = 564.0
+offset_right = 580.0
+offset_bottom = 716.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 1
+vertical_alignment = 1
+text = ""
